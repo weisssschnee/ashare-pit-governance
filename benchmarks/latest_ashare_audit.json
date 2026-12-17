@@ -1,0 +1,80 @@
+{
+  "ast_clean_accepted": false,
+  "ast_unlagged_blocked": true,
+  "ast_block_reason": "Quarantined or cutoff-violating field: `ctx_sentiment_unlagged`",
+  "pit_future_diff": 0.0,
+  "limit_lock_ic_audit": {
+    "paper_mean_rank_ic": 0.22877,
+    "executable_mean_rank_ic": 0.16579,
+    "limit_lock_ic_inflation": 0.06298,
+    "paper_icir_ann": 73.376,
+    "executable_icir_ann": 50.906
+  },
+  "roll_bounce_tca": {
+    "roll_lag1_autocorr": -0.4787,
+    "naive_last_price_sharpe": 94.07,
+    "latency_buffered_net_sharpe": -1335.16,
+    "mean_naive_bps_per_trade": 3.16,
+    "mean_realistic_bps_per_trade": -12.029
+  },
+  "auction_0925_uncross": {
+    "open_price": 10.1,
+    "matched_qty": 28000,
+    "continuous_book_orders": 1,
+    "opening_bid_0930": 10.12,
+    "opening_ask_0930": 10.11,
+    "rejected_cancels_after_0920": 1
+  },
+  "fwl_max_style_sector_leak": 8.103934190373252e-14,
+  "rmt_covariance_audit": {
+    "aspect_ratio_q": 0.5,
+    "mp_upper_edge": 2.9142,
+    "signal_eigenvalues_kept": 4.0,
+    "raw_corr_cond": 742.11,
+    "denoised_corr_cond": 56.45
+  },
+  "tradable_book_summary": {
+    "net_excess_arr_pct": 33.81,
+    "net_ir": 9.396,
+    "max_dd_pct": -0.54,
+    "avg_one_way_turnover_pct": 12.0
+  },
+  "no_trade_band_frontier": [
+    {
+      "kappa_bps": 0.0,
+      "turnover_pct": 79.03,
+      "pinned_pct": 0.0,
+      "net_alpha_bps": 20.65
+    },
+    {
+      "kappa_bps": 6.0,
+      "turnover_pct": 68.04,
+      "pinned_pct": 12.5,
+      "net_alpha_bps": 21.47
+    },
+    {
+      "kappa_bps": 12.0,
+      "turnover_pct": 55.83,
+      "pinned_pct": 29.2,
+      "net_alpha_bps": 20.99
+    },
+    {
+      "kappa_bps": 20.0,
+      "turnover_pct": 44.17,
+      "pinned_pct": 44.2,
+      "net_alpha_bps": 19.19
+    },
+    {
+      "kappa_bps": 32.0,
+      "turnover_pct": 22.5,
+      "pinned_pct": 70.8,
+      "net_alpha_bps": 11.38
+    },
+    {
+      "kappa_bps": 48.0,
+      "turnover_pct": 6.33,
+      "pinned_pct": 91.7,
+      "net_alpha_bps": 0.43
+    }
+  ]
+}
